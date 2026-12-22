@@ -1,0 +1,18 @@
+services:
+  dataview:
+    build: .
+    container_name: dataview
+    restart: unless-stopped
+    ports:
+      - "${PORT:-8787}:8787"
+    environment:
+      - PORT=8787
+      - HOST=0.0.0.0
+      - DATAVIEW_DB_PATH=/app/data/labeling.sqlite
+      - SESSION_SECRET=${SESSION_SECRET:-}
+      - MAX_UPLOAD_MB=${MAX_UPLOAD_MB:-100}
+    volumes:
+      - dataview_data:/app/data
+
+volumes:
+  dataview_data:
