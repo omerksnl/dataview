@@ -1,0 +1,14 @@
+{
+  "name": "dataview",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency, self-hosted team data labeling, SemVer dataset releases, ML benchmark tracking, and MCP AI-labeling platform (Node.js + SQLite).",
+  "scripts": {
+    "start": "node src/server.js",
+    "mcp": "node mcp/dataview-mcp.mjs",
+    "test": "node --test tests/app.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}

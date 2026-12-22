@@ -1,0 +1,26 @@
+{
+  "projectTitle": "Dataview",
+  "guidelines": "Select a dataset card to review and annotate records. Each record automatically loads the right labeling interface (Single Choice, Multi-Tag, 0–10 Rating, Free Text, or Image Box/Keypoint/Polygon). Admins can manage team roles, dataset visibility, and per-type labeling permissions in Settings.",
+  "lockMinutes": 15,
+  "defaultOptionsByTask": {
+    "single_choice": [
+      { "id": "Positive", "label": "Positive", "tone": "mint" },
+      { "id": "Neutral", "label": "Neutral", "tone": "stone" },
+      { "id": "Negative", "label": "Negative", "tone": "rose" }
+    ],
+    "multi_choice": [
+      { "id": "Billing", "label": "Billing" },
+      { "id": "Bug", "label": "Bug" },
+      { "id": "Feature Request", "label": "Feature Request" },
+      { "id": "Urgent", "label": "Urgent" },
+      { "id": "Account Access", "label": "Account Access" }
+    ],
+    "rating": { "min": 0, "max": 10, "minLabel": "0 · Poor", "maxLabel": "10 · Excellent" },
+    "bbox": [
+      { "id": "Product", "label": "Product", "color": "#2563eb" },
+      { "id": "Price Tag", "label": "Price Tag", "color": "#d97706" },
+      { "id": "Empty Slot", "label": "Empty Slot", "color": "#dc2626" },
+      { "id": "Damaged", "label": "Damaged", "color": "#7c3aed" }
+    ]
+  }
+}

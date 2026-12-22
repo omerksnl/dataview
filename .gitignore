@@ -1,0 +1,8 @@
+# Local runtime data & uploads
+data/*.sqlite
+data/*.sqlite-wal
+data/*.sqlite-shm
+data/uploads/
+.env
+.DS_Store
+node_modules/
