@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#eef1f5"/>
+  <!-- Shelf Backdrop -->
+  <rect x="40" y="30" width="720" height="440" rx="8" fill="#dfe5ec" stroke="#b9c4d0" stroke-width="2"/>
+  <!-- Top Shelf Bar -->
+  <rect x="40" y="215" width="720" height="18" fill="#8d99a8"/>
+  <!-- Bottom Shelf Bar -->
+  <rect x="40" y="420" width="720" height="18" fill="#8d99a8"/>
+
+  <!-- Top Row Products -->
+  <!-- Box 1: Cereal / Coffee -->
+  <rect x="85" y="75" width="115" height="140" rx="6" fill="#2c4a6e" stroke="#1b304a" stroke-width="2"/>
+  <rect x="100" y="95" width="85" height="36" rx="4" fill="#e8edf2"/>
+  <text x="142" y="118" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1b304a">COFFEE</text>
+  <rect x="108" y="146" width="70" height="10" rx="3" fill="#6b8eb5"/>
+  <rect x="115" y="166" width="56" height="8" rx="3" fill="#6b8eb5"/>
+
+  <!-- Bottle 2 -->
+  <rect x="245" y="95" width="72" height="120" rx="10" fill="#3a7d5c" stroke="#22523a" stroke-width="2"/>
+  <rect x="267" y="68" width="28" height="28" rx="4" fill="#22523a"/>
+  <rect x="255" y="130" width="52" height="48" rx="4" fill="#f7f6f2"/>
+  <text x="281" y="159" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#22523a">OLIVE</text>
+
+  <!-- Price Tag 1 -->
+  <rect x="95" y="218" width="70" height="22" rx="3" fill="#fff8dc" stroke="#b59f4c" stroke-width="1.5"/>
+  <text x="130" y="233" text-anchor="middle" font-family="Menlo, monospace" font-size="12" font-weight="700" fill="#333">$12.90</text>
+
+  <!-- Empty Gap (Out of Stock) -->
+  <rect x="360" y="88" width="145" height="122" rx="6" fill="none" stroke="#c0392b" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="432" y="154" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#a93226">EMPTY SLOT</text>
+
+  <!-- Box 3 -->
+  <rect x="550" y="82" width="140" height="133" rx="6" fill="#9c4242" stroke="#6e2828" stroke-width="2"/>
+  <rect x="568" y="104" width="104" height="36" rx="4" fill="#fdf2f2"/>
+  <text x="620" y="127" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#6e2828">PASTA 500g</text>
+
+  <!-- Bottom Row Products -->
+  <rect x="90" y="280" width="150" height="140" rx="8" fill="#c78b36" stroke="#8a5d1c" stroke-width="2"/>
+  <text x="165" y="355" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#fff">OAT MILK 1L</text>
+
+  <!-- Damaged / Tilted Box -->
+  <g transform="rotate(-7 380 350)">
+    <rect x="310" y="290" width="135" height="128" rx="6" fill="#52606d" stroke="#323f4b" stroke-width="2"/>
+    <path d="M310 290 L345 310 L328 332" fill="none" stroke="#f59e0b" stroke-width="3"/>
+    <text x="377" y="362" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">DENTED BOX</text>
+  </g>
+
+  <!-- Bottle Cluster -->
+  <rect x="515" y="295" width="76" height="125" rx="8" fill="#3b6e8c" stroke="#204459" stroke-width="2"/>
+  <rect x="615" y="295" width="76" height="125" rx="8" fill="#3b6e8c" stroke="#204459" stroke-width="2"/>
+  <rect x="530" y="423" width="78" height="22" rx="3" fill="#fff8dc" stroke="#b59f4c" stroke-width="1.5"/>
+  <text x="569" y="438" text-anchor="middle" font-family="Menlo, monospace" font-size="12" font-weight="700" fill="#333">$4.50</text>
+</svg>
